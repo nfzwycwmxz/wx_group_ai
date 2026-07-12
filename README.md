@@ -19,4 +19,6 @@ Python 3.12+
 DeepSeek API Key 目前只适配了这个大模型
 需要WX API，非公开
 
+有打包好的exe 直接使用！
+
 
